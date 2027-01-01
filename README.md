@@ -103,4 +103,4 @@ No. It performs 12 standard read-only HTTP GET checks.
 
 Distributed under the MIT Licence. See [LICENSE](LICENSE).
 
-© 2026 TAVARDT.
+© 2027 TAVARDT.
